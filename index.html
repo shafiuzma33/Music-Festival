@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoundWave Festival 2025</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>SoundWave</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#lineup">Lineup</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#tickets">Tickets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">SoundWave Festival</h1>
+            <p class="hero-subtitle">Experience the Ultimate Music Journey</p>
+            <p class="hero-date">August 22-24, 2025 | Rushikonda Beach, Vizag</p>
+            <div class="hero-buttons">
+                <a href="#tickets" class="btn btn-primary">Get Tickets</a>
+                <a href="#lineup" class="btn btn-secondary">View Lineup</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="image-container">
+                <img src="./images/ultra2022.jpg" alt="">
+                <iframe 
+                    title="Music Festival Experience" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lineup Section -->
+    <section id="lineup" class="lineup">
+        <div class="container">
+            <h2 class="section-title">Artist Lineup</h2>
+            <div class="lineup-grid">
+                <div class="artist-card headliner">
+                    <div class="artist-image"></div>
+                    <h3>The Electric Storms</h3>
+                    <p>Headliner - Day 1</p>
+                </div>
+                <div class="artist-card headliner">
+                    <div class="artist-image"></div>
+                    <h3>Neon Nights</h3>
+                    <p>Headliner - Day 2</p>
+                </div>
+                <div class="artist-card headliner">
+                    <div class="artist-image"></div>
+                    <h3>Cosmic Waves</h3>
+                    <p>Headliner - Day 3</p>
+                </div>
+                <div class="artist-card">
+                    <div class="artist-image"></div>
+                    <h3>Bass Drop</h3>
+                    <p>Electronic</p>
+                </div>
+                <div class="artist-card">
+                    <div class="artist-image"></div>
+                    <h3>Rhythm Kings</h3>
+                    <p>Hip Hop</p>
+                </div>
+                <div class="artist-card">
+                    <div class="artist-image"></div>
+                    <h3>Indie Souls</h3>
+                    <p>Alternative Rock</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="schedule">
+        <div class="container">
+            <h2 class="section-title">Festival Schedule</h2>
+            <div class="schedule-tabs">
+                <button class="tab-button active" data-day="day1">Day 1 - August 22</button>
+                <button class="tab-button" data-day="day2">Day 2 - August 23</button>
+                <button class="tab-button" data-day="day3">Day 3 - August 24</button>
+            </div>
+            <div class="schedule-content">
+                <div class="day-schedule active" id="day1">
+                    <div class="time-slot">
+                        <span class="time">2:00 PM</span>
+                        <span class="artist">Indie Souls</span>
+                        <span class="stage">Main Stage</span>
+                    </div>
+                    <div class="time-slot">
+                        <span class="time">4:00 PM</span>
+                        <span class="artist">Bass Drop</span>
+                        <span class="stage">Electronic Stage</span>
+                    </div>
+                    <div class="time-slot">
+                        <span class="time">6:00 PM</span>
+                        <span class="artist">Rhythm Kings</span>
+                        <span class="stage">Hip Hop Stage</span>
+                    </div>
+                    <div class="time-slot">
+                        <span class="time">9:00 PM</span>
+                        <span class="artist">The Electric Storms</span>
+                        <span class="stage">Main Stage</span>
+                    </div>
+                </div>
+                <div class="day-schedule" id="day2">
+                    <div class="time-slot">
+                        <span class="time">2:30 PM</span>
+                        <span class="artist">Indie Souls</span>
+                        <span class="stage">Alternative Stage</span>
+                    </div>
+                    <div class="time-slot">
+                        <span class="time">5:00 PM</span>
+                        <span class="artist">Bass Drop</span>
+                        <span class="stage">Main Stage</span>
+                    </div>
+                    <div class="time-slot">
+                        <span class="time">7:30 PM</span>
+                        <span class="artist">Rhythm Kings</span>
+                        <span class="stage">Main Stage</span>
+                    </div>
+                    <div class="time-slot">
+                        <span class="time">10:00 PM</span>
+                        <span class="artist">Neon Nights</span>
+                        <span class="stage">Main Stage</span>
+                    </div>
+                </div>
+                <div class="day-schedule" id="day3">
+                    <div class="time-slot">
+                        <span class="time">1:00 PM</span>
+                        <span class="artist">Indie Souls</span>
+                        <span class="stage">Acoustic Stage</span>
+                    </div>
+                    <div class="time-slot">
+                        <span class="time">4:30 PM</span>
+                        <span class="artist">Bass Drop</span>
+                        <span class="stage">Electronic Stage</span>
+                    </div>
+                    <div class="time-slot">
+                        <span class="time">7:00 PM</span>
+                        <span class="artist">Rhythm Kings</span>
+                        <span class="stage">Hip Hop Stage</span>
+                    </div>
+                    <div class="time-slot">
+                        <span class="time">9:30 PM</span>
+                        <span class="artist">Cosmic Waves</span>
+                        <span class="stage">Main Stage</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tickets Section -->
+    <section id="tickets" class="tickets">
+        <div class="container">
+            <h2 class="section-title">Get Your Tickets</h2>
+            <div class="ticket-grid">
+                <div class="ticket-card">
+                    <h3>General Admission</h3>
+                    <p class="price">$149</p>
+                    <ul>
+                        <li>3-Day Festival Access</li>
+                        <li>All Stages</li>
+                        <li>Food Court Access</li>
+                        <li>Festival Map & Schedule</li>
+                    </ul>
+                    <button class="btn btn-primary ticket-btn">Buy Now</button>
+                </div>
+                <div class="ticket-card vip">
+                    <div class="vip-badge">Most Popular</div>
+                    <h3>VIP Experience</h3>
+                    <p class="price">$299</p>
+                    <ul>
+                        <li>All General Admission Benefits</li>
+                        <li>VIP Viewing Areas</li>
+                        <li>Complimentary Drinks</li>
+                        <li>Private Restrooms</li>
+                        <li>Meet & Greet Opportunities</li>
+                    </ul>
+                    <button class="btn btn-primary ticket-btn">Buy Now</button>
+                </div>
+                <div class="ticket-card">
+                    <h3>Premium Pass</h3>
+                    <p class="price">$449</p>
+                    <ul>
+                        <li>All VIP Benefits</li>
+                        <li>Backstage Access</li>
+                        <li>Artist Photo Ops</li>
+                        <li>Premium Merchandise</li>
+                        <li>Exclusive After-Party</li>
+                    </ul>
+                    <button class="btn btn-primary ticket-btn">Buy Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact & Location</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Festival Venue</h3>
+                    <p>Rushikonda Beach Resort</p>
+                    <p>Near Jagan Palace</p>
+                    <p>Rushikonda Beach Beach, Vizag 530001</p>
+                    <br>
+                    <h3>Contact Information</h3>
+                    <p>Email: info@soundwavefestival.com</p>
+                    <p>Phone: 8309502426</p>
+                    <p>Follow us: @SoundWaveFest</p>
+                </div>
+                <div class="map-placeholder">
+                    <div class="map-content">
+                        <h3>Interactive Map</h3>
+                        <p>Rushikonda Beach </p>
+                        <button class="btn btn-secondary">Get Directions</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>SoundWave</h3>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#lineup">Lineup</a>
+                    <a href="#schedule">Schedule</a>
+                    <a href="#tickets">Tickets</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">YouTube</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 SoundWave Festival. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="src/script.js"></script>
+</body>
+</html>
